@@ -1,1 +1,9 @@
-# Sektra iOS
+# Xcode / macOS
+.DS_Store
+build/
+DerivedData/
+Payload/
+*.xcodeproj
+*.xcworkspace
+*.ipa
+*.xcuserstate
